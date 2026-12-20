@@ -9,7 +9,15 @@
   },
   "homepage": "https://nexaintel.ai/anthropic",
   "license": "MIT",
-  "icon": "./assets/nexa.png",
+  "repository": "https://github.com/nexaintel/nexa-intelligence",
+  "keywords": [
+    "customer feedback",
+    "review analysis",
+    "product research",
+    "customer questions",
+    "video transcripts"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://nexaintel.ai/anthropic",
   "supportUrl": "https://nexaintel.ai/anthropic",
   "privacyPolicyUrl": "https://app.nexaintel.ai/privacy",
