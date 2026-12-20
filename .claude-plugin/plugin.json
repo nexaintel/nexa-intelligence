@@ -1,0 +1,17 @@
+{
+  "name": "nexa-intelligence",
+  "version": "0.2.0",
+  "description": "Find customer questions and compare them with reviews and product claims in a saved Nexa Intelligence project.",
+  "author": {
+    "name": "Nexa Intelligence",
+    "email": "support@nexaintel.ai",
+    "url": "https://nexaintel.ai/"
+  },
+  "homepage": "https://nexaintel.ai/anthropic",
+  "license": "MIT",
+  "icon": "./assets/nexa.png",
+  "documentationUrl": "https://nexaintel.ai/anthropic",
+  "supportUrl": "https://nexaintel.ai/anthropic",
+  "privacyPolicyUrl": "https://app.nexaintel.ai/privacy",
+  "termsOfServiceUrl": "https://app.nexaintel.ai/terms"
+}

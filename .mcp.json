@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nexa-intelligence": {
+      "type": "http",
+      "url": "https://app.nexaintel.ai"
+    }
+  }
+}
